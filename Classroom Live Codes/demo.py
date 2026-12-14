@@ -43,17 +43,52 @@
 #--------------------------------------------------------------
 
 
-print('Enter your name:')
-name = input()
+# print('Enter your name:')
+# name = input()
 
-print('Enter your age:')
-age = int(input())
+# print('Enter your age:')
+# age = int(input())
 
-print('Hello', name, ', you will turn', age + 1, 'next year')
+# print('Hello', name, ', you will turn', age + 1, 'next year')
 
-#--------------------------------------------------------------
+# #--------------------------------------------------------------
 
-print('10' + '20') # 1020
-print(10 + 20) # 30
+# print('10' + '20') # 1020
+# print(10 + 20) # 30
 
-#--------------------------------------------------------------
+# #--------------------------------------------------------------
+
+
+# a = {1,2,3,4,5}
+# b = {1,2,3,10}
+
+# c = a | b
+# print(c)
+
+# c = a & b
+# print(c)
+
+# c = b - a
+# print(10 in b)
+
+# #--------------------------------------------------------------
+
+# student = {'name':'John', 'age':20, 'course':['Math', 'CompSci', 'Physics']}
+
+# for key, value in student.items():
+#     print(key, ':', value)
+
+# menu = ['Pizza', 'Burger', 'Pasta', 'Salad']
+# menu2 = ['Pizza', 'Burger', 'Pasta', 'Salad']
+
+# c = menu
+# print(menu)
+# print(c)
+
+# for index, item in enumerate(menu, start=1):
+#     print(index,item)
+
+
+data = [1, 2, 3, 4, 5]
+if (n := len(data)) > 3:
+    print(f"List has {n} items.")
