@@ -1,5 +1,5 @@
 # import everything from the module (not recommended)
-from arithmatic import *
+from m33_arithmatic import *
 
 def main():
     value1 = int(input('Enter 1st number:'))

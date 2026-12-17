@@ -1,14 +1,14 @@
-# import the whole module: call its functions as module_name.function()
-import arithmatic
+# import with alias: AR is a shorter name for the module m33_arithmatic
+import m33_arithmatic as AR
 
 def main():
     value1 = int(input('Enter 1st number:'))
     value2 = int(input('Enter 2st number:'))
 
-    ans = arithmatic.Addition(value1, value2)
+    ans = AR.Addition(value1, value2)
     print('Addition is: ', ans)
 
-    ans = arithmatic.Subtraction(value1, value2)
+    ans = AR.Subtraction(value1, value2)
     print('Subtraction is: ', ans)
 
 # run main() only when this file is executed directly (not when it is imported)
