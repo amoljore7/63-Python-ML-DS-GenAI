@@ -89,6 +89,23 @@
 #     print(index,item)
 
 
-data = [1, 2, 3, 4, 5]
-if (n := len(data)) > 3:
-    print(f"List has {n} items.")
+# data = [1, 2, 3, 4, 5]
+# if (n := len(data)) > 3:
+#     print(f"List has {n} items.")
+
+# a = 10
+# b = 10
+# c= 10
+# print(id(a))
+# print(id(b))
+# print(id(c))
+
+
+# def muF(x):
+#     return x*x*x
+
+# numbers = [1, 2, 3, 4, 5]
+# result = map(lambda num: num*num, numbers) # Returns a map object called as iterator
+# result = list(map(lambda num: num*num, numbers)) # Converts the map object to a list
+
+# print(result)
