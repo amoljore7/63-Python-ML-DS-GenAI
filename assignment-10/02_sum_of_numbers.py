@@ -1,4 +1,6 @@
-# Question 2: Write a function that accepts a number n and prints the sum of the numbers from 1 to n.
+# Question 2: Write a program which accepts one number and prints sum of first N natural numbers.
+# Input: 5
+# Output: 15
 
 def sumOfNum(n):
     sum = 0

@@ -1,4 +1,6 @@
-# Question 3: Write a function that accepts a number and prints its factorial.
+# Question 3: Write a program which accepts one number and prints factorial of that number.
+# Input: 5
+# Output: 120
 
 def factorial(no):
     num = no

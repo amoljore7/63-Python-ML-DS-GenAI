@@ -1,4 +1,4 @@
-# Question 5: Write a function that accepts a number n and prints all odd numbers from 1 to n.
+# Question 5: Write a program which accepts one number and prints all odd numbers till that number.
 
 def printOddNumber(no):
     for i in range(1,no+1):
