@@ -1,3 +1,5 @@
+# Question 6: Accept two numbers from the user and print their addition, subtraction, multiplication and division.
+
 print("Enter 1st number: ")
 no1 = int(input())
 

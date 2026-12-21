@@ -1,3 +1,5 @@
+# Question 5: What is the difference between a function that prints a value and a function that returns it?
+
 def Marvellous2(value):
     print("Accepted value is", value)   # only prints, returns nothing
 
