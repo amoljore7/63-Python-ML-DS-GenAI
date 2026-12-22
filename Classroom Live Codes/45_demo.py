@@ -88,7 +88,7 @@
 # for index, item in enumerate(menu, start=1):
 #     print(index,item)
 
-
+#--------------------------------------------------------------
 # data = [1, 2, 3, 4, 5]
 # if (n := len(data)) > 3:
 #     print(f"List has {n} items.")
@@ -100,7 +100,7 @@
 # print(id(b))
 # print(id(c))
 
-
+#--------------------------------------------------------------
 # def muF(x):
 #     return x*x*x
 
@@ -109,3 +109,40 @@
 # result = list(map(lambda num: num*num, numbers)) # Converts the map object to a list
 
 # print(result)
+#--------------------------------------------------------------
+import functools
+# def add(accumulator, current):
+#     print("accumulator =", accumulator, " current =", current)
+#     return accumulator + current
+# print(functools.reduce(add, [1, 2, 3, 4]))
+
+#--------------------------------------------------------------
+# people = [    
+#     {"name": "Amol", "age": 31},    
+#     {"name": "Rahul", "age": 22},    
+#     {"name": "Pooja", "age": 28},
+# ]
+
+# def group(acc,curr):
+#     if(curr['age'] > 25):
+#         acc[curr['name']] = curr['age']
+#     return acc
+
+# result = functools.reduce(group, people, {})
+
+# print(result)
+#--------------------------------------------------------------
+text = 'aqwerttreasddsacd'
+
+
+def count(acc, curr):
+    if(curr in acc):
+        acc[curr] = acc[curr] + 1
+    else:
+        acc[curr] = 1
+    return acc
+
+res = functools.reduce(count, text, {})
+print(res)
+#--------------------------------------------------------------
+
