@@ -1,3 +1,10 @@
+# What it does: Same as 96, but filterX, mapX and reduceX are imported from our module m98_marvellous_tools.
+#
+# Output:
+#   Filter data is :  [2, 4, 6, 8]
+#   Map data is :  [3, 5, 7, 9]
+#   After Reduce data is :  24
+
 from m98_marvellous_tools import filterX, mapX, reduceX
 
 checkEven= lambda no: no % 2 == 0

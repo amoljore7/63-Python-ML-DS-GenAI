@@ -1,3 +1,9 @@
+# What it does: A normal function call runs in the same (main) thread, so both IDs are the same.
+#
+# Output:
+#   Inside main :  8568283840
+#   Inside Demo :  8568283840
+
 import threading
 
 

@@ -1,3 +1,10 @@
+# What it does: Two new threads, so main, demo and hello all have different IDs.
+#
+# Output:
+#   Inside main :  <id 1>
+#   Inside Demo :  <id 2>
+#   Inside Hello :  <id 3>
+
 import threading
 
 

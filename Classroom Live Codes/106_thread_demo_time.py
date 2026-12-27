@@ -1,3 +1,10 @@
+# What it does: Same as 105, with the time measured using time.perf_counter().
+#
+# Output:
+#   Sum of Even element :  202499999550000000
+#   Sum of Odd element :  202500000000000000
+#   Times required : 22.2443   (depends on the machine)
+
 import time
 
 def sumEven(no):

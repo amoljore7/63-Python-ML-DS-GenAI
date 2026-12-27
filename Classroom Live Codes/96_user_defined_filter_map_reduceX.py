@@ -1,3 +1,10 @@
+# What it does: Same as 95, but the three tasks are written as lambda functions.
+#
+# Output:
+#   Filter data is :  [2, 4, 6, 8]
+#   Map data is :  [3, 5, 7, 9]
+#   After Reduce data is :  24
+
 checkEven= lambda no: no % 2 == 0
 
 increament = lambda no: no + 1

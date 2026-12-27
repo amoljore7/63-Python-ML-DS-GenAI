@@ -1,3 +1,9 @@
+# What it does: Own filterX and mapX: keep the even numbers, then add 1 to each.
+#
+# Output:
+#   Filter data is :  [2, 4, 6]
+#   Map data is :  [3, 5, 7]
+
 def checkEven(no):
     return no % 2 == 0
 

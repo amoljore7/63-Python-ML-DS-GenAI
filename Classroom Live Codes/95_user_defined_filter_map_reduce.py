@@ -1,3 +1,11 @@
+# What it does: Own filterX, mapX and reduceX: even numbers, add 1, then add them all.
+# reduceX starts from 0, which suits addition but not multiplication.
+#
+# Output:
+#   Filter data is :  [2, 4, 6, 8]
+#   Map data is :  [3, 5, 7, 9]
+#   After Reduce data is :  24
+
 def checkEven(no):
     return no % 2 == 0
 

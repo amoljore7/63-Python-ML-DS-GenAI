@@ -1,3 +1,9 @@
+# What it does: demo() runs in a new thread, so its ID is different from main.
+#
+# Output:
+#   Inside main :  8568283840
+#   Inside Demo :  6150418432
+
 import threading
 
 

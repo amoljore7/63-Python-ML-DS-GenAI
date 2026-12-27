@@ -1,3 +1,11 @@
+# What it does: Also counts CPU cores with psutil (install first: pip install psutil).
+# Physical = real cores. Logical = what the OS sees, which can be more than physical.
+#
+# Output:
+#   Processor and Architecture, then
+#   Physical cores :  <number>
+#   Logical cores :  <number>
+
 # platform independent
 
 import platform

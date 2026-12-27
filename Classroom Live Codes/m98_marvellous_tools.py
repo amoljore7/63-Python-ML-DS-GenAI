@@ -1,3 +1,8 @@
+# What it does: A module holding our own filterX, mapX and reduceX. It is imported by 97 and prints nothing.
+#
+# Output:
+#   (nothing)
+
 def filterX(task, elements):
     result = []
 

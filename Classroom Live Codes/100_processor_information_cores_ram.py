@@ -1,3 +1,11 @@
+# What it does: Processor, operating system, cores, RAM and disk details (needs psutil).
+# Dividing by 1024 ** 3 converts bytes into GB.
+#
+# Output:
+#   Processor, Architecture, Operating System, platform info,
+#   cores, Total RAM in GB, total / used / free disk in GB
+#   (values depend on the machine)
+
 # platform independent
 
 import platform
